@@ -1,3 +1,8 @@
+
+## Introduction  
+Hey, welcome to my computer science repository where I solve numerous problems that I have learnt throughout my degree. Feel free to contribute to my repository and share exciting problems that are useful in this course.
+
+
 ## Topics  
 
 1. [Dynamic Programming](https://github.com/UncleJustin13/Computer-Science-212/wiki/Dynamic-Programming)  
