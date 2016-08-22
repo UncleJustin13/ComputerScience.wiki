@@ -1,4 +1,4 @@
-# Topics  
+## Topics  
 
 1. [Dynamic Programming](https://github.com/UncleJustin13/Computer-Science-212/wiki/Dynamic-Programming)  
 
