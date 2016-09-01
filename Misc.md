@@ -1,1 +1,1 @@
-Miscellaneous Problems
+Given a deck of cards, we want to compare the time it takes to do a biased shuffle and unbiased shuffle. 
