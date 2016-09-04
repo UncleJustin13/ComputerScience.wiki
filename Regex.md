@@ -1,1 +1,1 @@
-1. Finding anagrams in a text using regular expressions.
+1. Finding anagrams in a text using regular expressions. [Anagrams](https://github.com/UncleJustin13/Computer-ScienceUWC/blob/master/applyHash.java)
