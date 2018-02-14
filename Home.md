@@ -15,4 +15,4 @@ Hey, welcome to my computer science repository where I solve numerous problems t
 
 ## PERL
 
-1. [Change all filenames in directory](https://github.com/UncleJustin13/ComputerScience/wiki/PERL)
+1. [Change all filenames in directory](https://github.com/UncleJustin13/ComputerScience/blob/master/foreach1.pl)
