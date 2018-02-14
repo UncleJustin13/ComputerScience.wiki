@@ -12,3 +12,7 @@ Hey, welcome to my computer science repository where I solve numerous problems t
 5. [Sorting](https://github.com/UncleJustin13/Computer-ScienceUWC/wiki/Sorting)  
 6. [Recursion](https://github.com/UncleJustin13/Computer-ScienceUWC/wiki/Recursion)  
 7. [Miscellaneous] (https://github.com/UncleJustin13/Computer-ScienceUWC/wiki/Misc)
+
+## PERL
+
+1. [Change all filenames in directory](https://github.com/UncleJustin13/ComputerScience/wiki/PERL)
