@@ -1,1 +1,1 @@
-1. Merge Sort using Divide-and-Conquer.
+1. [Merge Sort](https://github.com/UncleJustin13/ComputerScience/blob/master/MergeSort.java) using Divide-and-Conquer.
